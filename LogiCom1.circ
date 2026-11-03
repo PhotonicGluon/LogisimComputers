@@ -65,13 +65,13 @@
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <appear>
-      <rect fill="none" height="50" stroke="#000000" width="30" x="50" y="40"/>
-      <text dominant-baseline="central" font-family="SansSerif" font-size="12" font-weight="bold" text-anchor="middle" x="65" y="48">FA</text>
-      <text dominant-baseline="central" font-family="SansSerif" font-size="8" text-anchor="middle" x="59" y="60">X</text>
-      <text dominant-baseline="central" font-family="SansSerif" font-size="8" text-anchor="middle" x="59" y="71">Y</text>
-      <text dominant-baseline="central" font-family="SansSerif" font-size="8" text-anchor="middle" x="59" y="80">Z</text>
-      <text dominant-baseline="central" font-family="SansSerif" font-size="8" text-anchor="middle" x="71" y="60">S</text>
-      <text dominant-baseline="central" font-family="SansSerif" font-size="8" text-anchor="middle" x="70" y="80">C</text>
+      <rect fill="none" height="50" stroke="#ffffff" width="30" x="50" y="40"/>
+      <text dominant-baseline="central" fill="#ffffff" font-family="SansSerif" font-size="12" font-weight="bold" text-anchor="middle" x="65" y="48">FA</text>
+      <text dominant-baseline="central" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="middle" x="59" y="60">X</text>
+      <text dominant-baseline="central" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="middle" x="59" y="71">Y</text>
+      <text dominant-baseline="central" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="middle" x="59" y="80">Z</text>
+      <text dominant-baseline="central" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="middle" x="71" y="60">S</text>
+      <text dominant-baseline="central" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="middle" x="70" y="80">C</text>
       <circ-anchor facing="east" x="80" y="60"/>
       <circ-port dir="in" pin="70,120" x="50" y="70"/>
       <circ-port dir="in" pin="70,160" x="50" y="80"/>
@@ -137,61 +137,61 @@
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <appear>
-      <rect height="20" stroke="none" width="200" x="62" y="411"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="14" font-weight="bold" text-anchor="middle" x="165" y="426">EightBitAdder</text>
-      <rect height="3" stroke="none" width="10" x="50" y="59"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="64">X7</text>
-      <rect height="3" stroke="none" width="10" x="50" y="79"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="84">X6</text>
-      <rect height="3" stroke="none" width="10" x="50" y="99"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="104">X5</text>
-      <rect height="3" stroke="none" width="10" x="50" y="119"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="124">X4</text>
-      <rect height="3" stroke="none" width="10" x="50" y="139"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="144">X3</text>
-      <rect height="3" stroke="none" width="10" x="50" y="159"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="164">X2</text>
-      <rect height="3" stroke="none" width="10" x="50" y="179"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="184">X1</text>
-      <rect height="3" stroke="none" width="10" x="50" y="199"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="204">X0</text>
-      <rect height="3" stroke="none" width="10" x="50" y="229"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="234">Y7</text>
-      <rect height="3" stroke="none" width="10" x="50" y="249"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="254">Y6</text>
-      <rect height="3" stroke="none" width="10" x="50" y="269"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="274">Y5</text>
-      <rect height="3" stroke="none" width="10" x="50" y="289"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="294">Y4</text>
-      <rect height="3" stroke="none" width="10" x="50" y="309"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="314">Y3</text>
-      <rect height="3" stroke="none" width="10" x="50" y="329"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="334">Y2</text>
-      <rect height="3" stroke="none" width="10" x="50" y="349"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="354">Y1</text>
-      <rect height="3" stroke="none" width="10" x="50" y="369"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="374">Y0</text>
-      <rect height="3" stroke="none" width="10" x="50" y="399"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="404">Cin</text>
-      <rect height="3" stroke="none" width="10" x="260" y="59"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="64">S7</text>
-      <rect height="3" stroke="none" width="10" x="260" y="79"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="84">S6</text>
-      <rect height="3" stroke="none" width="10" x="260" y="99"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="104">S5</text>
-      <rect height="3" stroke="none" width="10" x="260" y="119"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="124">S4</text>
-      <rect height="3" stroke="none" width="10" x="260" y="139"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="144">S3</text>
-      <rect height="3" stroke="none" width="10" x="260" y="159"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="164">S2</text>
-      <rect height="3" stroke="none" width="10" x="260" y="179"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="184">S1</text>
-      <rect height="3" stroke="none" width="10" x="260" y="199"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="204">S0</text>
-      <rect height="3" stroke="none" width="10" x="260" y="228"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="234">Cout</text>
-      <rect fill="none" height="380" stroke="#000000" stroke-width="2" width="200" x="61" y="50"/>
+      <rect fill="#ffffff" height="20" stroke="none" width="200" x="62" y="411"/>
+      <text dominant-baseline="alphabetic" font-family="SansSerif" font-size="12" font-weight="bold" text-anchor="middle" x="165" y="423">EightBitAdder</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="59"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="start" x="65" y="64">X7</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="79"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="start" x="65" y="84">X6</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="99"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="start" x="65" y="104">X5</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="119"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="start" x="65" y="124">X4</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="139"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="start" x="65" y="144">X3</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="159"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="start" x="65" y="164">X2</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="179"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="start" x="65" y="184">X1</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="199"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="start" x="65" y="204">X0</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="229"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="start" x="65" y="234">Y7</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="249"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="start" x="65" y="254">Y6</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="269"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="start" x="65" y="274">Y5</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="289"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="start" x="65" y="294">Y4</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="309"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="start" x="65" y="314">Y3</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="329"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="start" x="65" y="334">Y2</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="349"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="start" x="65" y="354">Y1</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="369"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="start" x="65" y="374">Y0</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="399"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="start" x="65" y="404">Cin</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="59"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="end" x="255" y="64">S7</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="79"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="end" x="255" y="84">S6</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="99"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="end" x="255" y="104">S5</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="119"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="end" x="255" y="124">S4</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="139"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="end" x="255" y="144">S3</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="159"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="end" x="255" y="164">S2</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="179"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="end" x="255" y="184">S1</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="199"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="end" x="255" y="204">S0</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="228"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="12" text-anchor="end" x="255" y="234">Cout</text>
+      <rect fill="none" height="380" stroke="#ffffff" stroke-width="2" width="200" x="61" y="50"/>
       <circ-anchor facing="east" x="270" y="60"/>
       <circ-port dir="in" pin="70,100" x="50" y="140"/>
       <circ-port dir="in" pin="70,120" x="50" y="160"/>
@@ -441,43 +441,43 @@
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <appear>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="83" y="53">A7 - A0</text>
-      <rect height="10" stroke="none" width="3" x="68" y="31"/>
-      <rect height="3" stroke="none" width="12" x="49" y="89"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="63" y="105">Sub</text>
-      <rect height="3" stroke="none" width="10" x="150" y="49"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="149" y="87">S7-S0</text>
-      <rect height="3" stroke="none" width="10" x="150" y="58"/>
-      <rect height="3" stroke="none" width="10" x="150" y="68"/>
-      <rect height="3" stroke="none" width="10" x="150" y="79"/>
-      <rect height="3" stroke="none" width="10" x="150" y="88"/>
-      <rect height="3" stroke="none" width="10" x="150" y="98"/>
-      <rect height="3" stroke="none" width="10" x="150" y="108"/>
-      <rect height="3" stroke="none" width="10" x="149" y="118"/>
-      <rect height="3" stroke="none" width="10" x="150" y="139"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="145" y="144">CF</text>
-      <rect height="3" stroke="none" width="10" x="150" y="149"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="145" y="154">ZF</text>
-      <rect fill="none" height="118" stroke="#000000" stroke-width="2" width="90" x="60" y="40"/>
-      <rect height="10" stroke="none" width="3" x="79" y="30"/>
-      <rect height="10" stroke="none" width="3" x="89" y="30"/>
-      <rect height="10" stroke="none" width="3" x="99" y="30"/>
-      <rect height="10" stroke="none" width="3" x="109" y="29"/>
-      <rect height="10" stroke="none" width="3" x="119" y="30"/>
-      <rect height="10" stroke="none" width="3" x="129" y="31"/>
-      <rect height="10" stroke="none" width="3" x="139" y="30"/>
-      <rect height="3" stroke="none" width="10" x="51" y="99"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="63" y="93">En</text>
-      <text dominant-baseline="central" font-family="SansSerif" font-size="18" font-weight="bold" text-anchor="middle" x="106" y="95">ALU</text>
-      <rect height="10" stroke="none" width="3" x="129" y="159"/>
-      <rect height="10" stroke="none" width="3" x="109" y="157"/>
-      <rect height="10" stroke="none" width="3" x="89" y="158"/>
-      <rect height="10" stroke="none" width="3" x="68" y="159"/>
-      <rect height="10" stroke="none" width="3" x="79" y="158"/>
-      <rect height="10" stroke="none" width="3" x="139" y="158"/>
-      <rect height="10" stroke="none" width="3" x="99" y="158"/>
-      <rect height="10" stroke="none" width="3" x="119" y="158"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="83" y="155">B7 - B0</text>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="10" text-anchor="start" x="88" y="50">A7 - A0</text>
+      <rect fill="#ffffff" height="10" stroke="none" width="3" x="69" y="32"/>
+      <rect fill="#ffffff" height="3" stroke="none" width="12" x="49" y="89"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="10" text-anchor="start" x="63" y="103">Sub</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="150" y="49"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="10" text-anchor="end" x="149" y="87">S7-S0</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="150" y="58"/>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="150" y="68"/>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="150" y="79"/>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="150" y="88"/>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="150" y="98"/>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="150" y="108"/>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="149" y="118"/>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="150" y="139"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="10" text-anchor="end" x="148" y="144">CF</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="150" y="149"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="10" text-anchor="end" x="148" y="153">ZF</text>
+      <rect fill="none" height="118" stroke="#ffffff" stroke-width="2" width="90" x="60" y="40"/>
+      <rect fill="#ffffff" height="10" stroke="none" width="3" x="79" y="30"/>
+      <rect fill="#ffffff" height="10" stroke="none" width="3" x="89" y="30"/>
+      <rect fill="#ffffff" height="10" stroke="none" width="3" x="99" y="30"/>
+      <rect fill="#ffffff" height="10" stroke="none" width="3" x="109" y="29"/>
+      <rect fill="#ffffff" height="10" stroke="none" width="3" x="119" y="30"/>
+      <rect fill="#ffffff" height="10" stroke="none" width="3" x="129" y="31"/>
+      <rect fill="#ffffff" height="10" stroke="none" width="3" x="139" y="30"/>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="51" y="99"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="10" text-anchor="start" x="63" y="93">En</text>
+      <text dominant-baseline="central" fill="#ffffff" font-family="SansSerif" font-size="18" font-weight="bold" text-anchor="middle" x="106" y="95">ALU</text>
+      <rect fill="#ffffff" height="10" stroke="none" width="3" x="129" y="159"/>
+      <rect fill="#ffffff" height="10" stroke="none" width="3" x="109" y="157"/>
+      <rect fill="#ffffff" height="10" stroke="none" width="3" x="89" y="158"/>
+      <rect fill="#ffffff" height="10" stroke="none" width="3" x="69" y="159"/>
+      <rect fill="#ffffff" height="10" stroke="none" width="3" x="79" y="158"/>
+      <rect fill="#ffffff" height="10" stroke="none" width="3" x="139" y="158"/>
+      <rect fill="#ffffff" height="10" stroke="none" width="3" x="99" y="158"/>
+      <rect fill="#ffffff" height="10" stroke="none" width="3" x="119" y="158"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="SansSerif" font-size="10" text-anchor="start" x="83" y="155">B7 - B0</text>
       <circ-anchor facing="east" x="160" y="50"/>
       <circ-port dir="in" pin="100,210" x="80" y="30"/>
       <circ-port dir="in" pin="100,640" x="80" y="170"/>

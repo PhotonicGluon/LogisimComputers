@@ -13,6 +13,7 @@
   <lib desc="#Base" name="4"/>
   <lib desc="file#LC1_Arithmetic.circ" name="5"/>
   <lib desc="file#LC1_Memory.circ" name="6"/>
+  <lib desc="file#LC1_MSIComponents.circ" name="7"/>
   <main name="main"/>
   <options>
     <a name="gateUndefined" val="ignore"/>

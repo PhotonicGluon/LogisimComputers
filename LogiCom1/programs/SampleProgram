@@ -1,0 +1,13 @@
+v3.0 hex words plain
+# === SAMPLE PROGRAM ===
+#   0   LDA 13
+#   1   ADD 14
+#   2   SUB 15
+#   3   OUT
+#   4   HLT
+#   ...
+#   13  12
+#   14  34
+#   15  56
+# === END === 
+1D 2E 3F E0 F0 00 00 00 00 00 00 00 00 0C 22 38

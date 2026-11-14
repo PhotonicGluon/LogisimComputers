@@ -7,15 +7,15 @@ import sys
 INSTRUCTION_SET = [
     "NOP",
     "LD",
+    "LI",
+    "ST",
     "ADD",
     "SUB",
-    None,
-    None,
-    None,
-    None,
-    None,
-    None,
-    None,
+    "J",
+    "BC",
+    "BNC",
+    "BZ",
+    "BNZ",
     None,
     None,
     None,
@@ -86,14 +86,14 @@ def assemble(asm: list[str]) -> bytes:
 
         output.append((opcode << 4) + operand)
 
-    return b"".join([x.to_bytes() for x in output])
+    return b"".join([x.to_bytes(1, "big") for x in output])
            
 
 
 def write_to_file(filepath: os.PathLike[str], data: bytes) -> str:
     with open(filepath, "w") as f:
         f.write("v3.0 hex words plain\n")
-        f.write(" ".join([f"{byte:02X}" for byte in data]))
+        f.write(" ".join([f"{byte:02X}" for byte in data]) + "\n")
 
 
 if __name__ == "__main__":

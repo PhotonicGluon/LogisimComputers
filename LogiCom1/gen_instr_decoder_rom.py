@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
 # ROM stuff
-ROM_FILE = "InstructionDecoderROM"
+ROM_FILE = "instruction_decoder_ROM.bin"
 ROM_SIZE = 512
 
 
@@ -46,12 +46,12 @@ FI    = 0b00000000_00000001
 INSTRUCTIONS = {
     # NOP
     0b0000: [CO|MI, RO|II|CE, 0,     0,     0,            0, 0, 0],
-    # LDA
+    # LD
     0b0001: [CO|MI, RO|II|CE, IO|MI, RO|AI, 0,            0, 0, 0],
     # ADD
-    0b0010: [CO|MI, RO|II|CE, IO|MI, RO|BI, SUM_O|AI,     0, 0, 0],
+    0b0100: [CO|MI, RO|II|CE, IO|MI, RO|BI, SUM_O|AI,     0, 0, 0],
     # SUB
-    0b0011: [CO|MI, RO|II|CE, IO|MI, RO|BI, SUB|SUM_O|AI, 0, 0, 0],
+    0b0101: [CO|MI, RO|II|CE, IO|MI, RO|BI, SUB|SUM_O|AI, 0, 0, 0],
     # OUT
     0b1110: [CO|MI, RO|II|CE, AO|OI, 0,     0,            0, 0, 0],
     # HLT

@@ -74,6 +74,7 @@ FETCH = [
 INSTRUCTIONS: list[Instruction] = [
     Instruction("NOP",            0b0000, None,  None,  FETCH),
     Instruction("LD",             0b0001, None,  None,  FETCH + [IO|MI, RO|AI]),
+    Instruction("LDI",            0b0010, None,  None,  FETCH + [AO|BI, SUB|SUM_O|AI, IO|AI]),
     Instruction("ST",             0b0011, None,  None,  FETCH + [IO|MI, AO|RI]),
     Instruction("ADD",            0b0100, None,  None,  FETCH + [IO|MI, RO|BI, SUM_O|AI|FI]),
     Instruction("SUB",            0b0101, None,  None,  FETCH + [IO|MI, RO|BI, SUB|SUM_O|AI|FI]),

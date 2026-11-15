@@ -23,7 +23,7 @@ The following is the LogiCom-1 instruction set. The opcode is provided in little
 |---|---|---|---|---|
 | `0000`/`0` | No Operation | `NOP` | NA | No Operation |
 | `0001`/`1` | Load | `LD` | `A = M[op]` | Load contents of memory at address `op` into Accumulator |
-| `0010`/`2` |  |  |  |  |
+| `0010`/`2` | Load Immediate | `LDI` | `A = op` | Load `op` into Accumulator |
 | `0011`/`3` | Store | `ST` | `M[op] = A` | Store contents of Accumulator into memory at address `op` |
 | `0100`/`4` | Add | `ADD` | `A = A + M[op]` | Increment Accumulator by contents of memory at address `op` |
 | `0101`/`5` | Subtract | `SUB` | `A = A - M[op]` | Decrement Accumulator by contents of memory at address `op` |

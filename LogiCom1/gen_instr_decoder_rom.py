@@ -74,8 +74,19 @@ FETCH = [
 INSTRUCTIONS: list[Instruction] = [
     Instruction("NOP", 0b0000, None, None, FETCH),
     Instruction("LD", 0b0001, None, None, FETCH + [IO|MI, RO|AI]),
+    Instruction("LDI", 0b0010, None, None, FETCH + [IO|AI]),
+    Instruction("ST", 0b0011, None, None, FETCH + [IO|MI, AO|RI]),
     Instruction("ADD", 0b0100, None, None, FETCH + [IO|MI, RO|BI, SUM_O|AI]),
     Instruction("SUB", 0b0101, None, None, FETCH + [IO|MI, RO|BI, SUB|SUM_O|AI]),
+    Instruction("J", 0b0110, None, None, FETCH + [IO|J]),
+    Instruction("BC - CF unset", 0b0111, False, None, FETCH),
+    Instruction("BC - CF set", 0b0111, True, None, FETCH + [IO|J]),
+    Instruction("BNC - CF unset", 0b1000, False, None, FETCH + [IO|J]),
+    Instruction("BNC - CF set", 0b1000, True, None, FETCH),
+    Instruction("BZ - ZF unset", 0b1001, None, False, FETCH),
+    Instruction("BZ - ZF set", 0b1001, None, True, FETCH + [IO|J]),
+    Instruction("BNZ - ZF unset", 0b1010, None, False, FETCH),
+    Instruction("BNZ - ZF set", 0b1010, None, True, FETCH + [IO|J]),
     Instruction("OUT", 0b1110, None, None, FETCH + [AO|OI]),
     Instruction("HLT", 0b1111, None, None, FETCH + [HLT]),
 ]
@@ -84,14 +95,20 @@ INSTRUCTIONS: list[Instruction] = [
 def process_instructions() -> list[int]:
     rom_data = [0] * ROM_SIZE
 
+    max_microinstructions = 0
     for instruction in INSTRUCTIONS:
         for cf in instruction.cf_set:
             for zf in instruction.zf_set:
                 base_addr = instruction.opcode << 5 | cf << 4 | zf << 3
+
+                num_microinstructions = len(instruction.microinstructions)
                 for i, microinstruction in enumerate(instruction.microinstructions):
                     addr = base_addr + i
                     rom_data[addr] = microinstruction
 
+                max_microinstructions = max(num_microinstructions, max_microinstructions)
+
+    print(f"Early fetch possible after {max_microinstructions} microinstructions")
     return rom_data
 
 

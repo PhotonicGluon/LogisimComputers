@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 
+from dataclasses import dataclass
+
 # ROM stuff
 ROM_FILE = "instruction_decoder_ROM.bin"
 ROM_SIZE = 512
@@ -43,31 +45,52 @@ J     = 0b00000000_00000010
 FI    = 0b00000000_00000001
 
 # Instructions
-INSTRUCTIONS = {
-    # NOP
-    0b0000: [CO|MI, RO|II|CE, 0,     0,     0,            0, 0, 0],
-    # LD
-    0b0001: [CO|MI, RO|II|CE, IO|MI, RO|AI, 0,            0, 0, 0],
-    # ADD
-    0b0100: [CO|MI, RO|II|CE, IO|MI, RO|BI, SUM_O|AI,     0, 0, 0],
-    # SUB
-    0b0101: [CO|MI, RO|II|CE, IO|MI, RO|BI, SUB|SUM_O|AI, 0, 0, 0],
-    # OUT
-    0b1110: [CO|MI, RO|II|CE, AO|OI, 0,     0,            0, 0, 0],
-    # HLT
-    0b1111: [CO|MI, RO|II|CE, HLT,   0,     0,            0, 0, 0],
-}
+@dataclass
+class Instruction:
+    name: str
+    opcode: int
+    cf: bool | None
+    zf: bool | None
+    microinstructions: list[int]
+
+    @property
+    def cf_set(self) -> set[int]:
+        if self.cf is None:
+            return {0, 1}
+        return {int(self.cf)}
+
+    @property
+    def zf_set(self) -> set[int]:
+        if self.zf is None:
+            return {0, 1}
+        return {int(self.zf)}
+
+
+FETCH = [
+    CO|MI,
+    RO|II|CE
+]
+
+INSTRUCTIONS: list[Instruction] = [
+    Instruction("NOP", 0b0000, None, None, FETCH),
+    Instruction("LD", 0b0001, None, None, FETCH + [IO|MI, RO|AI]),
+    Instruction("ADD", 0b0100, None, None, FETCH + [IO|MI, RO|BI, SUM_O|AI]),
+    Instruction("SUB", 0b0101, None, None, FETCH + [IO|MI, RO|BI, SUB|SUM_O|AI]),
+    Instruction("OUT", 0b1110, None, None, FETCH + [AO|OI]),
+    Instruction("HLT", 0b1111, None, None, FETCH + [HLT]),
+]
 
 
 def process_instructions() -> list[int]:
     rom_data = [0] * ROM_SIZE
 
-    for opcode, microinstructions in INSTRUCTIONS.items():
-        # TODO: Handle CF and ZF
-        base_addr = opcode << 5
-        for i, microinstruction in enumerate(microinstructions):
-            addr = base_addr + i
-            rom_data[addr] = microinstruction
+    for instruction in INSTRUCTIONS:
+        for cf in instruction.cf_set:
+            for zf in instruction.zf_set:
+                base_addr = instruction.opcode << 5 | cf << 4 | zf << 3
+                for i, microinstruction in enumerate(instruction.microinstructions):
+                    addr = base_addr + i
+                    rom_data[addr] = microinstruction
 
     return rom_data
 

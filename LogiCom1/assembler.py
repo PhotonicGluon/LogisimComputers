@@ -7,7 +7,7 @@ import sys
 INSTRUCTION_SET = [
     "NOP",
     "LD",
-    "LI",
+    "LDI",
     "ST",
     "ADD",
     "SUB",
@@ -30,9 +30,6 @@ DATA_TOKEN = "#"
 def read_assembly(asm_file: os.PathLike[str]) -> list[str]:
     with open(asm_file) as f:
         asm = f.read().rstrip("\n").strip(" ").splitlines()  # Removes trailing newline, if present
-    
-    if len(asm) > 16:
-        raise ValueError(f"Assembly has too many lines (maximum 16, found {len(asm)})")
     
     return asm + [""] * (16 - len(asm))
 
@@ -58,7 +55,8 @@ def assemble(asm: list[str]) -> bytes:
         line = re.sub(f"{COMMENT_TOKEN}(?:.+)?", "", line).strip()  # Remove comments
 
         if line == "":
-            output.append(0)  # Nullbyte
+            if len(output) != 0:  # Skip any leading empty lines
+                output.append(0)  # Nullbyte
             continue
 
         if line.startswith(DATA_TOKEN):
@@ -85,6 +83,9 @@ def assemble(asm: list[str]) -> bytes:
             raise ValueError(f"Assembly at address {i} is invalid: associated data {e}")
 
         output.append((opcode << 4) + operand)
+
+    if len(output) > 16:
+        raise ValueError(f"Assembly has too many lines (maximum 16, found {len(output)})")
 
     return b"".join([x.to_bytes(1, "big") for x in output])
            

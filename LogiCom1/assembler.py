@@ -7,7 +7,7 @@ import sys
 INSTRUCTION_SET = [
     "NOP",
     "LD",
-    "LDI",
+    None,
     "ST",
     "ADD",
     "SUB",

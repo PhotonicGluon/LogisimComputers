@@ -58,11 +58,11 @@
     <a name="circuit" val="SRLatch"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="32.0"/>
-    <comp lib="0" loc="(110,220)" name="Pin">
+    <comp lib="0" loc="(300,220)" name="Pin">
       <a name="appearance" val="NewPins"/>
       <a name="label" val="S"/>
     </comp>
-    <comp lib="0" loc="(110,80)" name="Pin">
+    <comp lib="0" loc="(300,80)" name="Pin">
       <a name="appearance" val="NewPins"/>
       <a name="label" val="R"/>
     </comp>
@@ -80,8 +80,8 @@
     </comp>
     <comp lib="1" loc="(400,100)" name="NOR Gate"/>
     <comp lib="1" loc="(400,200)" name="NOR Gate"/>
-    <wire from="(110,220)" to="(340,220)"/>
-    <wire from="(110,80)" to="(340,80)"/>
+    <wire from="(300,220)" to="(340,220)"/>
+    <wire from="(300,80)" to="(340,80)"/>
     <wire from="(320,120)" to="(320,170)"/>
     <wire from="(320,120)" to="(340,120)"/>
     <wire from="(320,170)" to="(410,170)"/>

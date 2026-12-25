@@ -1,10 +1,69 @@
 # LogiCom-1
 
-An 8-bit computer in LogiSim.
+<p align="center">
+  <img src="./gallery/logicom1_fibonacci.gif" alt="Fibonacci Program Running on LogiCom-1">
+  <em>An 8-bit computer in LogiSim-Evolution.</em>
+</p>
+
+## Schematic
+
+![LogiCom-1 Schematic](./gallery/logicom1_schematic.png)
+
+## Usage
+
+### Writing A Program
+
+Refer to the [instruction set](#instruction-set) to write your assembly program.
+- Maximum of 16 lines of either data or instructions.
+    - Lines that consist of a comment that comes *before* any instruction are not counted.
+- Immediates can only be:
+  - **Unsigned**: 0 to 15 (inclusive)
+  - **Signed**: -8 to 7 (inclusive)
+- 'Raw' data values must start with a octothorpe (`#`) followed by the value, which can only be:
+  - **Unsigned**: 0 to 255 (inclusive)
+  - **Signed**: -128 to 127 (inclusive)
+
+Refer to the [sample programs](./programs) for some examples.
+
+### Assembling the Program
+
+Using Python 3, run:
+
+```bash
+python3 assembler.py <path to .asm file> <output path>
+```
+
+For example, to assemble `fibonacci.asm` in the `programs` directory:
+
+```bash
+python3 assembler.py programs/fibonacci.asm binaries/fibonacci.bin
+```
+
+### Loading a Program
+
+Open [`LogiCom1.circ`](./LogiCom1.circ) in LogiSim-Evolution v5.1.0. Then:
+
+1. Within the `main` circuit, scroll to the right until you see the `ProgrammingMode` toggle. 
+2. Right-click the ROM component below `ProgrammingMode` and select "Load Image...", then select the assembled `.bin` file.
+3. Using the pointer tool, click on `ProgrammingMode` to change it to a 1.
+4. Press the `ProgrammingModePulse` button **exactly 16 times**. The grey box within the ROM should cycle through all 16 values and *end back on the first value*.
+5. Click on `ProgrammingMode` to change it back to a 0.
+
+### Running a Program
+
+1. Click on `Clear`.
+2. Click on the play button to start the simulation.
+
+### Resetting
+
+1. Click on `Clear` and `Clear_RAM`.
+2. [Load a new program](#loading-a-program).
+
+---
 
 ## Instruction Format
 
-A LogiCom-1 instruction consists of an **opcode** and one **operand**. The instruction is written in *little-endian* and its format is as follows:
+A LogiCom-1 instruction consists of an **opcode** and one **operand**, and its format is as follows:
 
 ```
 +---------+---------+
